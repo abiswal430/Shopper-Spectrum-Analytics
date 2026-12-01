@@ -1,0 +1,469 @@
+{
+  "_type": "Project",
+  "_id": "1e486332eba14fd1ab502f8c3d55283a",
+  "name": "Shopper Spectrum - Module Interaction Diagram",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "a6142b17f4354e8cbaedd6e9c6e1e270",
+      "_parent": {
+        "$ref": "1e486332eba14fd1ab502f8c3d55283a"
+      },
+      "name": "Shopper Spectrum Module Model",
+      "ownedElements": [
+        {
+          "_type": "UMLComponent",
+          "_id": "8d144ef0f1004cb685916bc2e3243967",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "name": "Data Loading & Preparation",
+          "visibility": "public"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "5cdef89cde044c069b52cc25297e9639",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "name": "Exploratory Data Analysis",
+          "visibility": "public"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "88e98c4809a04c3189d03fd29ad62c49",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "name": "RFM Analysis",
+          "visibility": "public"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "31717f9be267428e97793eae43645f5d",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "name": "Customer Segmentation",
+          "visibility": "public"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "92aabca701ac47edaf1e4aa0bb2d5e0d",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "name": "Hybrid Recommendation",
+          "visibility": "public"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "88c2606f2ff84123bb927b12eb812a59",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "name": "Streamlit Dashboard",
+          "visibility": "public"
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "340268373498466eaad964905168719b",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "source": {
+            "$ref": "8d144ef0f1004cb685916bc2e3243967"
+          },
+          "target": {
+            "$ref": "5cdef89cde044c069b52cc25297e9639"
+          },
+          "name": "prepared data"
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "bbf59a32b8ba42acba3c2a39240ee1c8",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "source": {
+            "$ref": "8d144ef0f1004cb685916bc2e3243967"
+          },
+          "target": {
+            "$ref": "88e98c4809a04c3189d03fd29ad62c49"
+          },
+          "name": "customer transaction data"
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "efb0824bc0344ec29ed0c9427f455e35",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "source": {
+            "$ref": "88e98c4809a04c3189d03fd29ad62c49"
+          },
+          "target": {
+            "$ref": "31717f9be267428e97793eae43645f5d"
+          },
+          "name": "RFM features"
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "93ad8a1b36164543a2571ca0b419edb8",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "source": {
+            "$ref": "8d144ef0f1004cb685916bc2e3243967"
+          },
+          "target": {
+            "$ref": "92aabca701ac47edaf1e4aa0bb2d5e0d"
+          },
+          "name": "product/customer data"
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "ff7e6f38bd004cb88605273287f6e4de",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "source": {
+            "$ref": "88e98c4809a04c3189d03fd29ad62c49"
+          },
+          "target": {
+            "$ref": "92aabca701ac47edaf1e4aa0bb2d5e0d"
+          },
+          "name": "customer behaviour"
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "17b41d893ce9446d8ac1ee8990bd554c",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "source": {
+            "$ref": "5cdef89cde044c069b52cc25297e9639"
+          },
+          "target": {
+            "$ref": "88c2606f2ff84123bb927b12eb812a59"
+          },
+          "name": "EDA results"
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "51bffbcde42244a9a6a66ae060750d1e",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "source": {
+            "$ref": "88e98c4809a04c3189d03fd29ad62c49"
+          },
+          "target": {
+            "$ref": "88c2606f2ff84123bb927b12eb812a59"
+          },
+          "name": "RFM results"
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "2510dece86a84625b129e7de127b34e9",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "source": {
+            "$ref": "31717f9be267428e97793eae43645f5d"
+          },
+          "target": {
+            "$ref": "88c2606f2ff84123bb927b12eb812a59"
+          },
+          "name": "segment results"
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "c4e2749177754c21b0d7fd43aa8d76b0",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "source": {
+            "$ref": "92aabca701ac47edaf1e4aa0bb2d5e0d"
+          },
+          "target": {
+            "$ref": "88c2606f2ff84123bb927b12eb812a59"
+          },
+          "name": "recommendation results"
+        },
+        {
+          "_type": "UMLComponentDiagram",
+          "_id": "d0e6c6199f3e4570a96b4b3e2e96605b",
+          "_parent": {
+            "$ref": "a6142b17f4354e8cbaedd6e9c6e1e270"
+          },
+          "name": "Figure - Module Interaction Diagram of Shopper Spectrum",
+          "defaultDiagram": true,
+          "ownedViews": [
+            {
+              "_type": "UMLComponentView",
+              "_id": "e5760529e7264f22bb4f318f3a48884c",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "8d144ef0f1004cb685916bc2e3243967"
+              },
+              "font": "Arial;13;0",
+              "left": 80,
+              "top": 100,
+              "width": 240,
+              "height": 100
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "d8b3d132a4524c419e7343d0d5466241",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "5cdef89cde044c069b52cc25297e9639"
+              },
+              "font": "Arial;13;0",
+              "left": 380,
+              "top": 100,
+              "width": 240,
+              "height": 100
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "569c58f8090148f98847a4f4df800f39",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "88e98c4809a04c3189d03fd29ad62c49"
+              },
+              "font": "Arial;13;0",
+              "left": 680,
+              "top": 100,
+              "width": 240,
+              "height": 100
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "e1e188e900004b5d8931a223da1f3115",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "31717f9be267428e97793eae43645f5d"
+              },
+              "font": "Arial;13;0",
+              "left": 680,
+              "top": 350,
+              "width": 240,
+              "height": 100
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "147e71e07b3a4c829fa7082ec84d85a7",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "92aabca701ac47edaf1e4aa0bb2d5e0d"
+              },
+              "font": "Arial;13;0",
+              "left": 380,
+              "top": 600,
+              "width": 240,
+              "height": 100
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "c19338c5e61f4387ab661603a798571b",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "88c2606f2ff84123bb927b12eb812a59"
+              },
+              "font": "Arial;13;0",
+              "left": 80,
+              "top": 600,
+              "width": 240,
+              "height": 100
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "a6e3aa2c0e5a49c79bf1974ba46badb9",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "340268373498466eaad964905168719b"
+              },
+              "font": "Arial;11;0",
+              "tail": {
+                "$ref": "e5760529e7264f22bb4f318f3a48884c"
+              },
+              "head": {
+                "$ref": "d8b3d132a4524c419e7343d0d5466241"
+              },
+              "lineStyle": 2,
+              "points": "320:150;380:150"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "32f7bc9c1c55428c9bc651f3946ef744",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "bbf59a32b8ba42acba3c2a39240ee1c8"
+              },
+              "font": "Arial;11;0",
+              "tail": {
+                "$ref": "e5760529e7264f22bb4f318f3a48884c"
+              },
+              "head": {
+                "$ref": "569c58f8090148f98847a4f4df800f39"
+              },
+              "lineStyle": 2,
+              "points": "320:150;680:150"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "9b3cef04f3814e718a75acad04f7ce5f",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "efb0824bc0344ec29ed0c9427f455e35"
+              },
+              "font": "Arial;11;0",
+              "tail": {
+                "$ref": "569c58f8090148f98847a4f4df800f39"
+              },
+              "head": {
+                "$ref": "e1e188e900004b5d8931a223da1f3115"
+              },
+              "lineStyle": 2,
+              "points": "920:150;680:400"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "c2011b8e2c094d069c6f7973a682a806",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "93ad8a1b36164543a2571ca0b419edb8"
+              },
+              "font": "Arial;11;0",
+              "tail": {
+                "$ref": "e5760529e7264f22bb4f318f3a48884c"
+              },
+              "head": {
+                "$ref": "147e71e07b3a4c829fa7082ec84d85a7"
+              },
+              "lineStyle": 2,
+              "points": "320:150;380:650"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "4556aacf3f81409e87944b42fc834b84",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "ff7e6f38bd004cb88605273287f6e4de"
+              },
+              "font": "Arial;11;0",
+              "tail": {
+                "$ref": "569c58f8090148f98847a4f4df800f39"
+              },
+              "head": {
+                "$ref": "147e71e07b3a4c829fa7082ec84d85a7"
+              },
+              "lineStyle": 2,
+              "points": "920:150;380:650"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "1825423b829c4142b27b664df9adbd77",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "17b41d893ce9446d8ac1ee8990bd554c"
+              },
+              "font": "Arial;11;0",
+              "tail": {
+                "$ref": "d8b3d132a4524c419e7343d0d5466241"
+              },
+              "head": {
+                "$ref": "c19338c5e61f4387ab661603a798571b"
+              },
+              "lineStyle": 2,
+              "points": "620:150;80:650"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "b289085f2aa84f7384c1bb411ac0cc30",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "51bffbcde42244a9a6a66ae060750d1e"
+              },
+              "font": "Arial;11;0",
+              "tail": {
+                "$ref": "569c58f8090148f98847a4f4df800f39"
+              },
+              "head": {
+                "$ref": "c19338c5e61f4387ab661603a798571b"
+              },
+              "lineStyle": 2,
+              "points": "920:150;80:650"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "13c6698ce7cf42e4a949824e45390dfb",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "2510dece86a84625b129e7de127b34e9"
+              },
+              "font": "Arial;11;0",
+              "tail": {
+                "$ref": "e1e188e900004b5d8931a223da1f3115"
+              },
+              "head": {
+                "$ref": "c19338c5e61f4387ab661603a798571b"
+              },
+              "lineStyle": 2,
+              "points": "920:400;80:650"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "d93a2e4da56944a5ba45082f4aeda9e6",
+              "_parent": {
+                "$ref": "d0e6c6199f3e4570a96b4b3e2e96605b"
+              },
+              "model": {
+                "$ref": "c4e2749177754c21b0d7fd43aa8d76b0"
+              },
+              "font": "Arial;11;0",
+              "tail": {
+                "$ref": "147e71e07b3a4c829fa7082ec84d85a7"
+              },
+              "head": {
+                "$ref": "c19338c5e61f4387ab661603a798571b"
+              },
+              "lineStyle": 2,
+              "points": "620:650;80:650"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

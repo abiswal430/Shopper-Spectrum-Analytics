@@ -1,0 +1,270 @@
+{
+	"_type": "Project",
+	"_id": "23a5b4ebb774493d9f1ee5",
+	"name": "Shopper Spectrum CIE-1 - DFD Level 0",
+	"ownedElements": [
+		{
+			"_type": "DFDDataFlowModel",
+			"_id": "c92be6cee86f4164a09f8d",
+			"_parent": {
+				"$ref": "23a5b4ebb774493d9f1ee5"
+			},
+			"name": "Shopper Spectrum CIE-1 - DFD Level 0",
+			"ownedElements": [
+				{
+					"_type": "DFDDiagram",
+					"_id": "19ee1cc973c04fd3bcd07d",
+					"_parent": {
+						"$ref": "c92be6cee86f4164a09f8d"
+					},
+					"name": "Figure 4.2 - DFD Level 0",
+					"defaultDiagram": true,
+					"ownedViews": [
+						{
+							"_type": "DFDExternalEntityView",
+							"_id": "9f3b4da69f4244e1b019b8",
+							"_parent": {
+								"$ref": "19ee1cc973c04fd3bcd07d"
+							},
+							"model": {
+								"$ref": "2da442d8009e4e0589ba35"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9/GpMHX5Zs=",
+									"_parent": {
+										"$ref": "9f3b4da69f4244e1b019b8"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 110,
+									"top": 230,
+									"width": 200,
+									"height": 13,
+									"text": "Data Analyst / Project User",
+									"wordWrap": true
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9/GpMHYuQA=",
+									"_parent": {
+										"$ref": "9f3b4da69f4244e1b019b8"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 110,
+									"top": 225,
+									"width": 200,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 100,
+							"top": 220,
+							"width": 220,
+							"height": 100,
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9/GpMHX5Zs="
+							}
+						},
+						{
+							"_type": "DFDProcessView",
+							"_id": "2fa5363ceafa4d11b81531",
+							"_parent": {
+								"$ref": "19ee1cc973c04fd3bcd07d"
+							},
+							"model": {
+								"$ref": "e16bc37c36ee402697a8da"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9/GpMHazK0=",
+									"_parent": {
+										"$ref": "2fa5363ceafa4d11b81531"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 510,
+									"top": 213,
+									"width": 280,
+									"height": 13,
+									"text": "0.0 Shopper Spectrum\nAnalytical Platform",
+									"wordWrap": true
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9/GpMHbo7o=",
+									"_parent": {
+										"$ref": "2fa5363ceafa4d11b81531"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 510,
+									"top": 185,
+									"width": 280,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 500,
+							"top": 180,
+							"width": 300,
+							"height": 180,
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9/GpMHazK0="
+							},
+							"idLabel": {
+								"$ref": "AAAAAAGgL9/GpMHbo7o="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "84a523a06292499fb90667",
+							"_parent": {
+								"$ref": "19ee1cc973c04fd3bcd07d"
+							},
+							"model": {
+								"$ref": "2177323a0ead4bc78079ba"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9/GpcHdngA=",
+									"_parent": {
+										"$ref": "84a523a06292499fb90667"
+									},
+									"model": {
+										"$ref": "2177323a0ead4bc78079ba"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 285,
+									"top": 249,
+									"width": 251.94482421875,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "84a523a06292499fb90667"
+									},
+									"edgePosition": 1,
+									"text": "Request / Product Selection / View Analysis"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "2fa5363ceafa4d11b81531"
+							},
+							"tail": {
+								"$ref": "9f3b4da69f4244e1b019b8"
+							},
+							"lineStyle": 2,
+							"points": "320:270;500:270",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9/GpcHdngA="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "d220b1b05e184a42abf22e",
+							"_parent": {
+								"$ref": "19ee1cc973c04fd3bcd07d"
+							},
+							"model": {
+								"$ref": "8f945a6a1bbe492c8a0680"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9/GpcHfOqY=",
+									"_parent": {
+										"$ref": "d220b1b05e184a42abf22e"
+									},
+									"model": {
+										"$ref": "8f945a6a1bbe492c8a0680"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 219,
+									"top": 279,
+									"width": 381.27197265625,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "d220b1b05e184a42abf22e"
+									},
+									"edgePosition": 1,
+									"text": "Analytical Results / Segments / Recommendations / Visualizations"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "9f3b4da69f4244e1b019b8"
+							},
+							"tail": {
+								"$ref": "2fa5363ceafa4d11b81531"
+							},
+							"lineStyle": 2,
+							"points": "500:270;320:270",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9/GpcHfOqY="
+							}
+						}
+					]
+				},
+				{
+					"_type": "DFDExternalEntity",
+					"_id": "2da442d8009e4e0589ba35",
+					"_parent": {
+						"$ref": "c92be6cee86f4164a09f8d"
+					},
+					"name": "Data Analyst / Project User"
+				},
+				{
+					"_type": "DFDProcess",
+					"_id": "e16bc37c36ee402697a8da",
+					"_parent": {
+						"$ref": "c92be6cee86f4164a09f8d"
+					},
+					"name": "0.0 Shopper Spectrum\nAnalytical Platform"
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "2177323a0ead4bc78079ba",
+					"_parent": {
+						"$ref": "c92be6cee86f4164a09f8d"
+					},
+					"name": "Request / Product Selection / View Analysis",
+					"source": {
+						"$ref": "2da442d8009e4e0589ba35"
+					},
+					"target": {
+						"$ref": "e16bc37c36ee402697a8da"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "8f945a6a1bbe492c8a0680",
+					"_parent": {
+						"$ref": "c92be6cee86f4164a09f8d"
+					},
+					"name": "Analytical Results / Segments / Recommendations / Visualizations",
+					"source": {
+						"$ref": "e16bc37c36ee402697a8da"
+					},
+					"target": {
+						"$ref": "2da442d8009e4e0589ba35"
+					}
+				}
+			]
+		}
+	],
+	"documentVersion": 1
+}

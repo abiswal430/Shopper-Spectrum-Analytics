@@ -1,0 +1,1552 @@
+{
+	"_type": "Project",
+	"_id": "d270c9d672be4150a30672",
+	"name": "Shopper Spectrum CIE-1 - Data Flow Analysis",
+	"ownedElements": [
+		{
+			"_type": "DFDDataFlowModel",
+			"_id": "c2ef6e28c2a14a7ebeb920",
+			"_parent": {
+				"$ref": "d270c9d672be4150a30672"
+			},
+			"name": "Shopper Spectrum - Data Flow Analysis",
+			"ownedElements": [
+				{
+					"_type": "DFDDiagram",
+					"_id": "4505741f5b0f4085848c65",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Figure 4.1 - Overall Data Flow Analysis",
+					"defaultDiagram": true,
+					"ownedViews": [
+						{
+							"_type": "DFDDataStoreView",
+							"_id": "b82d7f73db9c46c188d603",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "827fdc16c0ba4af58a178e"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3e8zoiE=",
+									"_parent": {
+										"$ref": "b82d7f73db9c46c188d603"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 80,
+									"top": 70,
+									"width": 160,
+									"height": 26,
+									"text": "Historical Retail Transaction Dataset",
+									"wordWrap": true
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3e80XxI=",
+									"_parent": {
+										"$ref": "b82d7f73db9c46c188d603"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 65,
+									"top": 70,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 60,
+							"top": 60,
+							"width": 190,
+							"height": 110,
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3e8zoiE="
+							},
+							"idLabel": {
+								"$ref": "AAAAAAGgL9ns3e80XxI="
+							}
+						},
+						{
+							"_type": "DFDProcessView",
+							"_id": "f60cbfee3b0245af8ec293",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "7806f7da0df941a98993ad"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3e82RMo=",
+									"_parent": {
+										"$ref": "f60cbfee3b0245af8ec293"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 310,
+									"top": 93,
+									"width": 160,
+									"height": 13,
+									"text": "Data Preprocessing",
+									"wordWrap": true
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3e83KY8=",
+									"_parent": {
+										"$ref": "f60cbfee3b0245af8ec293"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 310,
+									"top": 65,
+									"width": 160,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 300,
+							"top": 60,
+							"width": 180,
+							"height": 130,
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3e82RMo="
+							},
+							"idLabel": {
+								"$ref": "AAAAAAGgL9ns3e83KY8="
+							}
+						},
+						{
+							"_type": "DFDDataStoreView",
+							"_id": "c394ac2b1e5b4cfb9f7d69",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "144d9fe971c0407bbff840"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3e85jYE=",
+									"_parent": {
+										"$ref": "c394ac2b1e5b4cfb9f7d69"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 560,
+									"top": 70,
+									"width": 160,
+									"height": 13,
+									"text": "Cleaned Transaction Data",
+									"wordWrap": true
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3e868yQ=",
+									"_parent": {
+										"$ref": "c394ac2b1e5b4cfb9f7d69"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 545,
+									"top": 70,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 540,
+							"top": 60,
+							"width": 190,
+							"height": 110,
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3e85jYE="
+							},
+							"idLabel": {
+								"$ref": "AAAAAAGgL9ns3e868yQ="
+							}
+						},
+						{
+							"_type": "DFDProcessView",
+							"_id": "1ce02498e092405d92ff22",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "efc30ebcdf874d3b8ab241"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3e880J8=",
+									"_parent": {
+										"$ref": "1ce02498e092405d92ff22"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 550,
+									"top": 273,
+									"width": 150,
+									"height": 13,
+									"text": "EDA Analysis",
+									"wordWrap": true
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3e898IU=",
+									"_parent": {
+										"$ref": "1ce02498e092405d92ff22"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 550,
+									"top": 245,
+									"width": 150,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 540,
+							"top": 240,
+							"width": 170,
+							"height": 120,
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3e880J8="
+							},
+							"idLabel": {
+								"$ref": "AAAAAAGgL9ns3e898IU="
+							}
+						},
+						{
+							"_type": "DFDProcessView",
+							"_id": "ec0ec3f3568041b1a589fb",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "fabe210e13714c29a88a80"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3e8/VGg=",
+									"_parent": {
+										"$ref": "ec0ec3f3568041b1a589fb"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 790,
+									"top": 253,
+									"width": 150,
+									"height": 13,
+									"text": "RFM Analysis",
+									"wordWrap": true
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3u9AncQ=",
+									"_parent": {
+										"$ref": "ec0ec3f3568041b1a589fb"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 790,
+									"top": 225,
+									"width": 150,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 780,
+							"top": 220,
+							"width": 170,
+							"height": 120,
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3e8/VGg="
+							},
+							"idLabel": {
+								"$ref": "AAAAAAGgL9ns3u9AncQ="
+							}
+						},
+						{
+							"_type": "DFDDataStoreView",
+							"_id": "6eda0d7c763c487a9f6559",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "aac48eb4bbe942b38e625f"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3u9CZPU=",
+									"_parent": {
+										"$ref": "6eda0d7c763c487a9f6559"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 800,
+									"top": 70,
+									"width": 160,
+									"height": 13,
+									"text": "Product / Purchasing Data",
+									"wordWrap": true
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3u9DdzI=",
+									"_parent": {
+										"$ref": "6eda0d7c763c487a9f6559"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 785,
+									"top": 70,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 780,
+							"top": 60,
+							"width": 190,
+							"height": 110,
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3u9CZPU="
+							},
+							"idLabel": {
+								"$ref": "AAAAAAGgL9ns3u9DdzI="
+							}
+						},
+						{
+							"_type": "DFDProcessView",
+							"_id": "ea412337ed57405191186a",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "3610e9fb6c244618a61269"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3u9FK9Q=",
+									"_parent": {
+										"$ref": "ea412337ed57405191186a"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 790,
+									"top": 433,
+									"width": 170,
+									"height": 26,
+									"text": "K-Means Customer Segmentation",
+									"wordWrap": true
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3u9GWME=",
+									"_parent": {
+										"$ref": "ea412337ed57405191186a"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 790,
+									"top": 405,
+									"width": 170,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 780,
+							"top": 400,
+							"width": 190,
+							"height": 120,
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3u9FK9Q="
+							},
+							"idLabel": {
+								"$ref": "AAAAAAGgL9ns3u9GWME="
+							}
+						},
+						{
+							"_type": "DFDDataStoreView",
+							"_id": "62551e0b727447c6965078",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "f412de17ad06432295d79f"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3u9IgbM=",
+									"_parent": {
+										"$ref": "62551e0b727447c6965078"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 1030,
+									"top": 410,
+									"width": 160,
+									"height": 13,
+									"text": "Customer Segment Data",
+									"wordWrap": true
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3u9Jn04=",
+									"_parent": {
+										"$ref": "62551e0b727447c6965078"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 1015,
+									"top": 410,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 1010,
+							"top": 400,
+							"width": 190,
+							"height": 110,
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3u9IgbM="
+							},
+							"idLabel": {
+								"$ref": "AAAAAAGgL9ns3u9Jn04="
+							}
+						},
+						{
+							"_type": "DFDProcessView",
+							"_id": "26a5e494f93a4b8db28051",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "1687c65888d84c45ac8a3e"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3u9LhMc=",
+									"_parent": {
+										"$ref": "26a5e494f93a4b8db28051"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 1020,
+									"top": 213,
+									"width": 200,
+									"height": 13,
+									"text": "Hybrid Product Recommendation",
+									"wordWrap": true
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3u9Mkto=",
+									"_parent": {
+										"$ref": "26a5e494f93a4b8db28051"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 1020,
+									"top": 185,
+									"width": 200,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 1010,
+							"top": 180,
+							"width": 220,
+							"height": 130,
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3u9LhMc="
+							},
+							"idLabel": {
+								"$ref": "AAAAAAGgL9ns3u9Mkto="
+							}
+						},
+						{
+							"_type": "DFDProcessView",
+							"_id": "5bc6918f3aa244219def47",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "d012893ad5a4490d9666d8"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3u9OPrg=",
+									"_parent": {
+										"$ref": "5bc6918f3aa244219def47"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 1020,
+									"top": 653,
+									"width": 190,
+									"height": 13,
+									"text": "Streamlit Dashboard",
+									"wordWrap": true
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3u9Pc60=",
+									"_parent": {
+										"$ref": "5bc6918f3aa244219def47"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 1020,
+									"top": 625,
+									"width": 190,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 1010,
+							"top": 620,
+							"width": 210,
+							"height": 130,
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3u9OPrg="
+							},
+							"idLabel": {
+								"$ref": "AAAAAAGgL9ns3u9Pc60="
+							}
+						},
+						{
+							"_type": "DFDDataStoreView",
+							"_id": "7248c2168a3c48e7ac1834",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "a160124a34864d8fbcf0d6"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3u9RHrw=",
+									"_parent": {
+										"$ref": "7248c2168a3c48e7ac1834"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 1030,
+									"top": 810,
+									"width": 180,
+									"height": 13,
+									"text": "Analytical Results",
+									"wordWrap": true
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGgL9ns3u9SFbY=",
+									"_parent": {
+										"$ref": "7248c2168a3c48e7ac1834"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 1015,
+									"top": 810,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 1010,
+							"top": 800,
+							"width": 210,
+							"height": 110,
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3u9RHrw="
+							},
+							"idLabel": {
+								"$ref": "AAAAAAGgL9ns3u9SFbY="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "1a356367296a4d869cc49b",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "1655304d0a55496eadb390"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3u9UHTI=",
+									"_parent": {
+										"$ref": "1a356367296a4d869cc49b"
+									},
+									"model": {
+										"$ref": "1655304d0a55496eadb390"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 216,
+									"top": 104,
+									"width": 119.45654296875,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "1a356367296a4d869cc49b"
+									},
+									"edgePosition": 1,
+									"text": "Transaction Records"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "f60cbfee3b0245af8ec293"
+							},
+							"tail": {
+								"$ref": "b82d7f73db9c46c188d603"
+							},
+							"lineStyle": 2,
+							"points": "250:125;300:125",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3u9UHTI="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "43fc66b358324fcab1e351",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "ee2db1d8dfa646d4af203e"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3+9WbE0=",
+									"_parent": {
+										"$ref": "43fc66b358324fcab1e351"
+									},
+									"model": {
+										"$ref": "ee2db1d8dfa646d4af203e"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 425,
+									"top": 149,
+									"width": 171.49462890625,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "43fc66b358324fcab1e351"
+									},
+									"edgePosition": 1,
+									"text": "Cleaned Transaction Records"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "c394ac2b1e5b4cfb9f7d69"
+							},
+							"tail": {
+								"$ref": "f60cbfee3b0245af8ec293"
+							},
+							"lineStyle": 2,
+							"points": "480:170;540:170",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3+9WbE0="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "17075a2ff0034f50943ef0",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "c8bd26fca12d40adb3bbb0"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3+9Y0LM=",
+									"_parent": {
+										"$ref": "17075a2ff0034f50943ef0"
+									},
+									"model": {
+										"$ref": "c8bd26fca12d40adb3bbb0"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 607,
+									"top": 198,
+									"width": 84.55078125,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "17075a2ff0034f50943ef0"
+									},
+									"edgePosition": 1,
+									"text": "Prepared Data"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "1ce02498e092405d92ff22"
+							},
+							"tail": {
+								"$ref": "c394ac2b1e5b4cfb9f7d69"
+							},
+							"lineStyle": 2,
+							"points": "635:170;635:240",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3+9Y0LM="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "8bc0f69a42654d6bb32041",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "9de678eff1814ca68b90fb"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3+9anN8=",
+									"_parent": {
+										"$ref": "8bc0f69a42654d6bb32041"
+									},
+									"model": {
+										"$ref": "9de678eff1814ca68b90fb"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 556,
+									"top": 259,
+									"width": 158.46923828125,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "8bc0f69a42654d6bb32041"
+									},
+									"edgePosition": 1,
+									"text": "Customer Transaction Data"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "ec0ec3f3568041b1a589fb"
+							},
+							"tail": {
+								"$ref": "c394ac2b1e5b4cfb9f7d69"
+							},
+							"lineStyle": 2,
+							"points": "635:170;635:280;780:280",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3+9anN8="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "1d5f270b876e4b1ba39469",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "d0dd0c6388274c2da4c696"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3+9ciR4=",
+									"_parent": {
+										"$ref": "1d5f270b876e4b1ba39469"
+									},
+									"model": {
+										"$ref": "d0dd0c6388274c2da4c696"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 680,
+									"top": 94,
+									"width": 151.7470703125,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "1d5f270b876e4b1ba39469"
+									},
+									"edgePosition": 1,
+									"text": "Product / Purchasing Data"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "6eda0d7c763c487a9f6559"
+							},
+							"tail": {
+								"$ref": "c394ac2b1e5b4cfb9f7d69"
+							},
+							"lineStyle": 2,
+							"points": "730:115;780:115",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3+9ciR4="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "01e97d3e92d0480f828ef6",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "a82657d2d02c4dc183180d"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3+9eoOY=",
+									"_parent": {
+										"$ref": "01e97d3e92d0480f828ef6"
+									},
+									"model": {
+										"$ref": "a82657d2d02c4dc183180d"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 838,
+									"top": 363,
+									"width": 83.07177734375,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "01e97d3e92d0480f828ef6"
+									},
+									"edgePosition": 1,
+									"text": "RFM Features"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "ea412337ed57405191186a"
+							},
+							"tail": {
+								"$ref": "ec0ec3f3568041b1a589fb"
+							},
+							"lineStyle": 2,
+							"points": "865:340;865:400",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3+9eoOY="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "4db9f6072cc548889e2c59",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "d60b8c20ffcf469a9ed818"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3+9giVY=",
+									"_parent": {
+										"$ref": "4db9f6072cc548889e2c59"
+									},
+									"model": {
+										"$ref": "d60b8c20ffcf469a9ed818"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 931,
+									"top": 489,
+									"width": 118.49169921875,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "4db9f6072cc548889e2c59"
+									},
+									"edgePosition": 1,
+									"text": "Customer Segments"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "62551e0b727447c6965078"
+							},
+							"tail": {
+								"$ref": "ea412337ed57405191186a"
+							},
+							"lineStyle": 2,
+							"points": "970:510;1010:510",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3+9giVY="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "9f2cc500708c457c91f1b8",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "b6febc2eeb674177b82b7a"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3+9iBis=",
+									"_parent": {
+										"$ref": "9f2cc500708c457c91f1b8"
+									},
+									"model": {
+										"$ref": "b6febc2eeb674177b82b7a"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 809,
+									"top": 224,
+									"width": 133.681640625,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "9f2cc500708c457c91f1b8"
+									},
+									"edgePosition": 1,
+									"text": "Purchasing Information"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "26a5e494f93a4b8db28051"
+							},
+							"tail": {
+								"$ref": "6eda0d7c763c487a9f6559"
+							},
+							"lineStyle": 2,
+							"points": "875:170;875:245;1010:245",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3+9iBis="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "620157909eb746b8b1bc0f",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "27e4f0ccb85c41508bb351"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3+9kiL0=",
+									"_parent": {
+										"$ref": "620157909eb746b8b1bc0f"
+									},
+									"model": {
+										"$ref": "27e4f0ccb85c41508bb351"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 1015,
+									"top": 348,
+									"width": 180.63525390625,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "620157909eb746b8b1bc0f"
+									},
+									"edgePosition": 1,
+									"text": "Customer Segment Information"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "26a5e494f93a4b8db28051"
+							},
+							"tail": {
+								"$ref": "62551e0b727447c6965078"
+							},
+							"lineStyle": 2,
+							"points": "1120:400;1120:310",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3+9kiL0="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "c00edaa132ca4c18b64182",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "ed928884e9f54da99036d2"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3+9mGd8=",
+									"_parent": {
+										"$ref": "c00edaa132ca4c18b64182"
+									},
+									"model": {
+										"$ref": "ed928884e9f54da99036d2"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 1061,
+									"top": 458,
+									"width": 148.84619140625,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "c00edaa132ca4c18b64182"
+									},
+									"edgePosition": 1,
+									"text": "Recommendation Results"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "5bc6918f3aa244219def47"
+							},
+							"tail": {
+								"$ref": "26a5e494f93a4b8db28051"
+							},
+							"lineStyle": 2,
+							"points": "1120:310;1120:620",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3+9mGd8="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "8630556e52f34e7bbdd49d",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "b394dfe0c0e44094b6489c"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3+9odFY=",
+									"_parent": {
+										"$ref": "8630556e52f34e7bbdd49d"
+									},
+									"model": {
+										"$ref": "b394dfe0c0e44094b6489c"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 589,
+									"top": 664,
+									"width": 73.68994140625,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "8630556e52f34e7bbdd49d"
+									},
+									"edgePosition": 1,
+									"text": "EDA Results"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "5bc6918f3aa244219def47"
+							},
+							"tail": {
+								"$ref": "1ce02498e092405d92ff22"
+							},
+							"lineStyle": 2,
+							"points": "625:360;625:685;1010:685",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3+9odFY="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "5d1a050a3b2942739df495",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "e048754b9ada4567809158"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3+9qsDs=",
+									"_parent": {
+										"$ref": "5d1a050a3b2942739df495"
+									},
+									"model": {
+										"$ref": "e048754b9ada4567809158"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 828,
+									"top": 664,
+									"width": 75.1181640625,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "5d1a050a3b2942739df495"
+									},
+									"edgePosition": 1,
+									"text": "RFM Results"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "5bc6918f3aa244219def47"
+							},
+							"tail": {
+								"$ref": "ec0ec3f3568041b1a589fb"
+							},
+							"lineStyle": 2,
+							"points": "865:340;865:685;1010:685",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3+9qsDs="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "09acf694010344aaa17f13",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "04ce8372ed46443399ae9e"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3+9s8Cs=",
+									"_parent": {
+										"$ref": "09acf694010344aaa17f13"
+									},
+									"model": {
+										"$ref": "04ce8372ed46443399ae9e"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 812,
+									"top": 664,
+									"width": 127.181640625,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "09acf694010344aaa17f13"
+									},
+									"edgePosition": 1,
+									"text": "Segmentation Results"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "5bc6918f3aa244219def47"
+							},
+							"tail": {
+								"$ref": "ea412337ed57405191186a"
+							},
+							"lineStyle": 2,
+							"points": "875:520;875:685;1010:685",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3+9s8Cs="
+							}
+						},
+						{
+							"_type": "DFDDataFlowView",
+							"_id": "3061c37cacec462d8d4d26",
+							"_parent": {
+								"$ref": "4505741f5b0f4085848c65"
+							},
+							"model": {
+								"$ref": "519842b301e64552a62b93"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGgL9ns3+9ubNw=",
+									"_parent": {
+										"$ref": "3061c37cacec462d8d4d26"
+									},
+									"model": {
+										"$ref": "519842b301e64552a62b93"
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 1070,
+									"top": 768,
+									"width": 119.22802734375,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "3061c37cacec462d8d4d26"
+									},
+									"edgePosition": 1,
+									"text": "Dashboard Analytics"
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "7248c2168a3c48e7ac1834"
+							},
+							"tail": {
+								"$ref": "5bc6918f3aa244219def47"
+							},
+							"lineStyle": 2,
+							"points": "1115:750;1115:800",
+							"nameLabel": {
+								"$ref": "AAAAAAGgL9ns3+9ubNw="
+							}
+						}
+					]
+				},
+				{
+					"_type": "DFDDataStore",
+					"_id": "827fdc16c0ba4af58a178e",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Historical Retail Transaction Dataset"
+				},
+				{
+					"_type": "DFDProcess",
+					"_id": "7806f7da0df941a98993ad",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Data Preprocessing"
+				},
+				{
+					"_type": "DFDDataStore",
+					"_id": "144d9fe971c0407bbff840",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Cleaned Transaction Data"
+				},
+				{
+					"_type": "DFDProcess",
+					"_id": "efc30ebcdf874d3b8ab241",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "EDA Analysis"
+				},
+				{
+					"_type": "DFDProcess",
+					"_id": "fabe210e13714c29a88a80",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "RFM Analysis"
+				},
+				{
+					"_type": "DFDProcess",
+					"_id": "3610e9fb6c244618a61269",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "K-Means Customer Segmentation"
+				},
+				{
+					"_type": "DFDDataStore",
+					"_id": "f412de17ad06432295d79f",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Customer Segment Data"
+				},
+				{
+					"_type": "DFDDataStore",
+					"_id": "aac48eb4bbe942b38e625f",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Product / Purchasing Data"
+				},
+				{
+					"_type": "DFDProcess",
+					"_id": "1687c65888d84c45ac8a3e",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Hybrid Product Recommendation"
+				},
+				{
+					"_type": "DFDProcess",
+					"_id": "d012893ad5a4490d9666d8",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Streamlit Dashboard"
+				},
+				{
+					"_type": "DFDDataStore",
+					"_id": "a160124a34864d8fbcf0d6",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Analytical Results"
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "1655304d0a55496eadb390",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Transaction Records",
+					"source": {
+						"$ref": "827fdc16c0ba4af58a178e"
+					},
+					"target": {
+						"$ref": "7806f7da0df941a98993ad"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "ee2db1d8dfa646d4af203e",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Cleaned Transaction Records",
+					"source": {
+						"$ref": "7806f7da0df941a98993ad"
+					},
+					"target": {
+						"$ref": "144d9fe971c0407bbff840"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "c8bd26fca12d40adb3bbb0",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Prepared Data",
+					"source": {
+						"$ref": "144d9fe971c0407bbff840"
+					},
+					"target": {
+						"$ref": "efc30ebcdf874d3b8ab241"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "9de678eff1814ca68b90fb",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Customer Transaction Data",
+					"source": {
+						"$ref": "144d9fe971c0407bbff840"
+					},
+					"target": {
+						"$ref": "fabe210e13714c29a88a80"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "d0dd0c6388274c2da4c696",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Product / Purchasing Data",
+					"source": {
+						"$ref": "144d9fe971c0407bbff840"
+					},
+					"target": {
+						"$ref": "aac48eb4bbe942b38e625f"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "a82657d2d02c4dc183180d",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "RFM Features",
+					"source": {
+						"$ref": "fabe210e13714c29a88a80"
+					},
+					"target": {
+						"$ref": "3610e9fb6c244618a61269"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "d60b8c20ffcf469a9ed818",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Customer Segments",
+					"source": {
+						"$ref": "3610e9fb6c244618a61269"
+					},
+					"target": {
+						"$ref": "f412de17ad06432295d79f"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "b6febc2eeb674177b82b7a",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Purchasing Information",
+					"source": {
+						"$ref": "aac48eb4bbe942b38e625f"
+					},
+					"target": {
+						"$ref": "1687c65888d84c45ac8a3e"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "27e4f0ccb85c41508bb351",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Customer Segment Information",
+					"source": {
+						"$ref": "f412de17ad06432295d79f"
+					},
+					"target": {
+						"$ref": "1687c65888d84c45ac8a3e"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "ed928884e9f54da99036d2",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Recommendation Results",
+					"source": {
+						"$ref": "1687c65888d84c45ac8a3e"
+					},
+					"target": {
+						"$ref": "d012893ad5a4490d9666d8"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "b394dfe0c0e44094b6489c",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "EDA Results",
+					"source": {
+						"$ref": "efc30ebcdf874d3b8ab241"
+					},
+					"target": {
+						"$ref": "d012893ad5a4490d9666d8"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "e048754b9ada4567809158",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "RFM Results",
+					"source": {
+						"$ref": "fabe210e13714c29a88a80"
+					},
+					"target": {
+						"$ref": "d012893ad5a4490d9666d8"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "04ce8372ed46443399ae9e",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Segmentation Results",
+					"source": {
+						"$ref": "3610e9fb6c244618a61269"
+					},
+					"target": {
+						"$ref": "d012893ad5a4490d9666d8"
+					}
+				},
+				{
+					"_type": "DFDDataFlow",
+					"_id": "519842b301e64552a62b93",
+					"_parent": {
+						"$ref": "c2ef6e28c2a14a7ebeb920"
+					},
+					"name": "Dashboard Analytics",
+					"source": {
+						"$ref": "d012893ad5a4490d9666d8"
+					},
+					"target": {
+						"$ref": "a160124a34864d8fbcf0d6"
+					}
+				}
+			]
+		}
+	],
+	"documentVersion": 1
+}
